@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="it"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+<title>Joa & Joi — Borse</title></head>
+<body>
+
+  <nav class="nav">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Joa & Joi logo">
+      <strong>Joa & Joi</strong>
+    </div>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="texture-switch">
+      <span class="small">Texture:</span>
+      <div class="tx" data-k="linen" title="Linen"></div>
+      <div class="tx" data-k="paper" title="Paper"></div>
+      <div class="tx" data-k="canvas" title="Canvas"></div>
+      <div class="tx" data-k="herringbone" title="Herringbone"></div>
+      <div class="tx" data-k="terrazzo" title="Terrazzo"></div>
+      <div class="tx" data-k="fiber" title="Fiber"></div>
+    </div>
+  </nav>
+
+<header class="container hero">
+  <div class="hero-card">
+    <h1>Borse essenziali,<br>estetica quotidiana.</h1>
+    <p class="lead">Selezione curata di tote, crossbody, hobo e mini. Prezzi indicativi, descrizioni chiare e look pulito.</p>
+    <a class="btn" href="shop.html">Entra nello shop</a>
+    <div style="margin-top:10px">
+      <span class="badge">Spedizione 48h</span>
+      <span class="badge">Reso 14 giorni</span>
+      <span class="badge">Pagamento sicuro</span>
+    </div>
+  </div>
+  <img src="assets/images/aurora-tote.jpg" alt="Aurora Tote">
+</header>
+
+<main class="container">
+  <div class="section-title">
+    <h2>Più amate</h2>
+    <a class="btn btn-outline" href="shop.html">Vedi tutto</a>
+  </div>
+  <div class="grid" id="featured"></div>
+</main>
+
+<footer class="footer container"><div>© <span id="year"></span> Joa & Joi.</div></footer>
+<script src="script.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear(); renderGrid('featured', PRODUCTS.slice(0,3));</script>
+</body></html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+<title>Shop — Joa & Joi</title></head>
+<body>
+
+  <nav class="nav">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="Joa & Joi logo">
+      <strong>Joa & Joi</strong>
+    </div>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="texture-switch">
+      <span class="small">Texture:</span>
+      <div class="tx" data-k="linen" title="Linen"></div>
+      <div class="tx" data-k="paper" title="Paper"></div>
+      <div class="tx" data-k="canvas" title="Canvas"></div>
+      <div class="tx" data-k="herringbone" title="Herringbone"></div>
+      <div class="tx" data-k="terrazzo" title="Terrazzo"></div>
+      <div class="tx" data-k="fiber" title="Fiber"></div>
+    </div>
+  </nav>
+
+<main class="container">
+  <div class="section-title">
+    <h1>Shop</h1>
+    <span class="small" id="count"></span>
+  </div>
+  <div class="filters">
+    <input class="input" id="q" placeholder="Cerca modelli…">
+    <select class="select" id="material">
+      <option value="">Tutti i materiali</option>
+      <option value="Pelle vegana">Pelle vegana</option>
+      <option value="Pelle martellata">Pelle martellata</option>
+      <option value="Pelle liscia">Pelle liscia</option>
+      <option value="Pelle saffiano">Pelle saffiano</option>
+      <option value="Pelle pieno fiore">Pelle pieno fiore</option>
+      <option value="Pelle scamosciata">Pelle scamosciata</option>
+    </select>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer class="footer container"><div>© <span id="year"></span> Joa & Joi.</div></footer>
+<script src="script.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear(); initShop();</script>
+</body></html>
